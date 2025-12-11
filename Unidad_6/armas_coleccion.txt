@@ -1,0 +1,3 @@
+ID|Nombre|Rareza|Tipo|Material
+1|rrr|3|arco|madera
+2|dfc|5|espada|obcidiana
